@@ -1,0 +1,16 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+ .card {
+  padding: 2em;
+}
+
+.card:hover .btn-outline-primary {
+  background-color: #0d6efd;
+  color: #fff;
+  transition: all 0.3s ease;
+}
